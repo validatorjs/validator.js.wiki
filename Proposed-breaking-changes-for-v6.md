@@ -1,1 +1,2 @@
 - [#532](https://github.com/chriso/validator.js/pull/532): `isInt()` should allow leading zeroes by default
+- [#516](https://github.com/chriso/validator.js/pull/532): `escape()` should escape additional chars
