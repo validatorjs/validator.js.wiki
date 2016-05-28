@@ -1,1 +1,1 @@
-- #532: `isInt()` should allow leading zeroes by default
+- [#532](https://github.com/chriso/validator.js/pull/532): `isInt()` should allow leading zeroes by default
