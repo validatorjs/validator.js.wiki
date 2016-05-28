@@ -1,0 +1,1 @@
+- #532: `isInt()` should allow leading zeroes by default
