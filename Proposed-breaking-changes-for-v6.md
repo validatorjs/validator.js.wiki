@@ -1,2 +1,3 @@
+- [#326](https://github.com/chriso/validator.js/issues/326#issuecomment-222992073): `isNumeric()` should allow floats
 - [#532](https://github.com/chriso/validator.js/pull/532): `isInt()` should allow leading zeroes by default
 - [#516](https://github.com/chriso/validator.js/pull/516): `escape()` should escape additional chars
