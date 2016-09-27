@@ -1,2 +1,2 @@
-- [#326](https://github.com/chriso/validator.js/issues/326#issuecomment-222992073): `isNumeric()` should allow floats~~ Floats will be locale-aware eventually
+- [#326](https://github.com/chriso/validator.js/issues/326#issuecomment-222992073): `isNumeric()` should allow floats
 - [#544](https://github.com/chriso/validator.js/issues/544): `isFloat()` min and max options should be renamed `gte` and `lte`, respectively, and new `gt` and `lt` options should be added
