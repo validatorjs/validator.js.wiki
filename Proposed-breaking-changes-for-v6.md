@@ -1,5 +1,4 @@
 - [#326](https://github.com/chriso/validator.js/issues/326#issuecomment-222992073): `isNumeric()` should allow floats
 - [#516](https://github.com/chriso/validator.js/pull/516): `escape()` should escape additional chars
 - [#532](https://github.com/chriso/validator.js/pull/532): `isInt()` should allow leading zeroes by default
-- [#574](https://github.com/chriso/validator.js/issues/574): `isNull()` should be renamed or removed
 - [#544](https://github.com/chriso/validator.js/issues/544): `isFloat()` min and max options should be renamed `gte` and `lte`, respectively, and new `gt` and `lt` options should be added
