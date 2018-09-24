@@ -12,3 +12,4 @@ Some guiding principles I've tried to stick to (by @chriso):
 1. Try to grab a reference (RFC, wikipedia page, whatever) for new validators
 1. I mostly ignore the feature request issues. If someone wants it badly enough, they'll submit a PR. Keeping them open for a while is also useful in gauging how many other people want the feature.
 1. If in doubt, open the PR/issue up for discussion and tag me
+1. Keep the `CHANGELOG.md` up to date after each merge
