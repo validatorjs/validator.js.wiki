@@ -15,7 +15,7 @@ We have situation where someone opens a PR and they are not able to do some clea
   ```
    $ git fetch other master
   ```
-- Merge the fetched branch and fix merge conflicts if any, e.g.
+- Merge the fetched branch and fix merge conflicts if any (NB: using [`-X theirs`](https://stackoverflow.com/questions/173919/is-there-a-theirs-version-of-git-merge-s-ours), then fix the issues on rebuid (`npm test`), e.g.
   ```
   $ git merge other/master
   ```
