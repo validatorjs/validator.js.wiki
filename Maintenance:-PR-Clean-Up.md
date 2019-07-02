@@ -20,8 +20,14 @@ We have situation where someone opens a PR and they are not able to do some clea
   $ git merge other/master
   ```
 - **Make all the necessary changes**, run tests and commit the work.
+- In your **commit body**, remember to add:
+  ```
+  Co-authored-by: name <name@example.com>
+  
+  closes #<pr-id> #<original-issue-id-if-any>
+  ```
 - Push the new work to _your remote_ (the fork on your GH profile), eg.
   ```
   $ git push prof chore-clean-#923
   ```
-- Go to GH and create a new PR, linking it up with the old PR. Include the command in the body, to close the old PR, e.g. `closes #923`
+- Go to GH and create a new PR, linking it up with the old PR.
