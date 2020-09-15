@@ -13,3 +13,16 @@ Some guiding principles I've tried to stick to (by @chriso):
 1. I mostly ignore the feature request issues. If someone wants it badly enough, they'll submit a PR. Keeping them open for a while is also useful in gauging how many other people want the feature.
 1. If in doubt, open the PR/issue up for discussion and tag me
 1. Keep the `CHANGELOG.md` up to date after each merge
+
+## Release Process
+
+- wait for enough commits to build up. We can release as often as we like, but it takes a while 😅
+- Run npm test to make sure tests pass + transpile ES6 + compile the min version. Commit any changes to the git tree here; sometimes a PR was merged but wasn't transpiled/compiled properly because the user didn't run the tests locally
+- Bump the version in both `package.json` and `src/index.js`. Run npm test again to make sure the version is included in transpiled/compiled versions. We try to follow semver, so if there's at least one breaking change, bump the major version, OR if there's at least one new feature, bump the minor version, OR I bump the patch version.
+- Manually update CHANGELOG.md. It's much easier with the squashed commits now but it'd be cool to automate this somehow
+- If the version is something like `1.2.3`, then run `git commit -m 1.2.3 && git tag 1.2.3 && git push && git push --tags`
+- Once everything looks ready, run `npm publish` in the local directory.
+
+It might be easier/better to lean on GitHub releases more (https://github.com/validatorjs/validator.js/releases), since people may be more familiar with that than looking at a `CHANGELOG.md`.
+
+Stick with the latest stable node.js when doing the local builds.
