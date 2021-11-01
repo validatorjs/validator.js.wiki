@@ -20,7 +20,10 @@ Some guiding principles I've tried to stick to (by @chriso):
 - Run `npm test` to make sure tests pass + transpile ES6 + compile the min version. Commit any changes to the git tree here; sometimes a PR was merged but wasn't transpiled/compiled properly because the user didn't run the tests locally
 - Bump the version in both `package.json` and `src/index.js`. Run npm test again to make sure the version is included in transpiled/compiled versions. We try to follow semver, so if there's at least one breaking change, bump the major version, OR if there's at least one new feature, bump the minor version, OR I bump the patch version.
 - Manually update CHANGELOG.md. It's much easier with the squashed commits now but it'd be cool to automate this somehow
-- If the version is something like `1.2.3`, then run `git commit -m 1.2.3 && git tag 1.2.3 && git push && git push --tags`
+- If the version is something like `1.2.3`, then run:
+```sh
+ver=1.2.3 && git commit -m $(ver) && git tag $(ver) && git push && git push --tags
+```
 - Once everything looks ready, run `npm publish` in the local directory.
 
 It might be easier/better to lean on GitHub releases more (https://github.com/validatorjs/validator.js/releases), since people may be more familiar with that than looking at a `CHANGELOG.md`.
