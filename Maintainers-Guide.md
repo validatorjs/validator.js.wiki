@@ -20,6 +20,10 @@ Some guiding principles I've tried to stick to (by @chriso):
 - Run `npm test` to make sure tests pass + transpile ES6 + compile the min version. Commit any changes to the git tree here; sometimes a PR was merged but wasn't transpiled/compiled properly because the user didn't run the tests locally
 - Bump the version in both `package.json` and `src/index.js`. Run npm test again to make sure the version is included in transpiled/compiled versions. We try to follow semver, so if there's at least one breaking change, bump the major version, OR if there's at least one new feature, bump the minor version, OR I bump the patch version.
 - Manually update CHANGELOG.md. It's much easier with the squashed commits now but it'd be cool to automate this somehow
+- Stage the new changes:
+```sh
+git add CHANGELOG.md package.json src/index.js
+```
 - If the version is something like `1.2.3`, then run:
 ```sh
 ver=1.2.3 && git commit -m $ver && git tag $ver && git push && git push --tags
