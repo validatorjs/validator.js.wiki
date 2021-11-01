@@ -22,7 +22,7 @@ Some guiding principles I've tried to stick to (by @chriso):
 - Manually update CHANGELOG.md. It's much easier with the squashed commits now but it'd be cool to automate this somehow
 - If the version is something like `1.2.3`, then run:
 ```sh
-ver=1.2.3 && git commit -m $(ver) && git tag $(ver) && git push && git push --tags
+ver=1.2.3 && git commit -m $ver && git tag $ver && git push && git push --tags
 ```
 - Once everything looks ready, run `npm publish` in the local directory.
 
