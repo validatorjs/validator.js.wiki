@@ -30,6 +30,7 @@ ver=1.2.3 && git commit -m $ver && git tag $ver && git push && git push --tags
 ```
 - Once everything looks ready, run `npm publish` in the local directory.
 
+**NOTE:**
 It might be easier/better to lean on GitHub releases more (https://github.com/validatorjs/validator.js/releases), since people may be more familiar with that than looking at a `CHANGELOG.md`.
 
 Stick with the latest stable node.js when doing the local builds.
