@@ -20,6 +20,10 @@ We have situation where someone opens a PR and they are not able to do some clea
   $ git merge other/master
   ```
 - **Make all the necessary changes**, run tests and commit the work.
+- To get the users email address to be used in the `Co-authored-by`, you can go back to the PR and click on any of their commits:
+![image](https://user-images.githubusercontent.com/261265/215662532-0e03c445-f05b-4c9e-8999-6b063838adc9.png)
+    - On the browser's address bar, add `.patch` on the URL and click enter.
+    - You should see details of their email or the privacy-enhanced one by Github in the `From:` field.
 - In your **commit body**, remember to add:
   ```
   Co-authored-by: name <name@example.com>
