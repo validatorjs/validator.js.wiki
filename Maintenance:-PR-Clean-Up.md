@@ -19,7 +19,7 @@ We have situation where someone opens a PR and they are not able to do some clea
   ```
 - Merge the fetched branch and fix merge conflicts if any (NB: using [`-X ours`](https://stackoverflow.com/questions/173919/is-there-a-theirs-version-of-git-merge-s-ours), then add back their work manually, e.g.
   ```
-  $ git merge other/master
+  $ git merge -X ours other/master
   ```
 - **Make all the necessary changes**, run tests and commit the work.
 - To get the users email address to be used in the `Co-authored-by`, you can go back to the PR and click on any of their commits:
