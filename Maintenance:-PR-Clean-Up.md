@@ -9,7 +9,9 @@ We have situation where someone opens a PR and they are not able to do some clea
   ```
   $ git remote add other git@github.com:odrzutowiec/validator.js.git
   ```
-  ![update-pr-1](https://user-images.githubusercontent.com/261265/60383359-33f5a380-9a78-11e9-821f-91ef1bd2866b.png)
+  
+![image](https://user-images.githubusercontent.com/261265/215665273-c240ba72-1000-4bdf-9349-710e484e443b.png)
+
 - Checkout a new branch off `master`, can name it `chore-clean-#<pr-id>`
 - Fetch the work from the remote branch (will not always be `master`, depends on what the author called it), e.g.
   ```
