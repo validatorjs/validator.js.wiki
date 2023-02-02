@@ -30,6 +30,15 @@ ver=1.2.3 && git commit -m $ver && git tag $ver && git push && git push --tags
 ```
 - Once everything looks ready, run `npm publish` in the local directory.
 
+## General Guide on Versioning
+
+1. We use semver: `M.m.f` -> `major.minor.patch/fix`
+2. A new validator is taken as a new feature, so bumps up `m+1`
+3. An enhancement (eg adding new locale) or fix to an existing validator is
+taken as a fix, so we bump `f+1` (that's if there was no bump in (1) above)
+4. When there's a breaking change, we bump `M+1`, and this overrides the rest for that particular release.
+
+
 **NOTE:**
 
 It might be easier/better to lean on GitHub releases more (https://github.com/validatorjs/validator.js/releases), since people may be more familiar with that than looking at a `CHANGELOG.md`.
